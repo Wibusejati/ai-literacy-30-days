@@ -14,5 +14,5 @@ Repositori ini berisi catatan belajar, eksperimen, dan proyek mini harian selama
   1. 
   2. 
   3. 
-- **Kendala / Catatan:** 
+- **Kendala / Catatan:*modul nya lumayan banyak* 
 - **Rencana Besok:** Lanjut modul *The Intelligence Behind AI* & mulai kerangka Proyek Mini #1 (Python).
