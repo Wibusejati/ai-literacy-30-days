@@ -6,21 +6,6 @@ Repositori ini berisi catatan belajar, kredensial gratis, eksperimen, dan proyek
 
 ## 🏆 Kredensial & Badge Gratis
 - [x] **IBM SkillsBuild — AI Fundamentals** (Credly): [Lihat Badge Credly](https://www.credly.com/users/muhamadridwan)
-- [ ] **Google — Introduction to Generative AI**: *(Menunggu klaim)*
+- [x] **Google — Introduction to Generative AI**: *(https://www.skills.google/public_profiles/d474a427-c7e3-4eb1-9c24-d1ff77fae441)
 
 ---
-
-## 📅 Progres Harian
-
-### Hari 1
-- **Fokus:** Setup GitHub Projects & selesaikan IBM SkillsBuild (*AI Fundamentals*)
-- **Yang sudah dikerjakan:**
-  - Membuat papan Kanban `30 Hari: AI & Portofolio`
-  - Membuat repo `ai-literacy-30-days` untuk dokumentasi harian
-  - Menyelesaikan seluruh modul **AI Fundamentals** di IBM SkillsBuild & mengklaim **badge Credly gratis** 🎉
-- **3 Poin Inti Hari Ini:**
-  1. mengetahui tentang fundamental ai
-  2. mengetahui jenis jenis ai 
-  3. mengetahui fungsi fungsi nya
-- **Kendala / Catatan:** 
-- **Rencana Besok:** Lanjut klaim badge **Google Introduction to Generative AI** atau mulai kerangka **Proyek Mini #1** (Python).
